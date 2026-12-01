@@ -1,0 +1,38 @@
+{
+ "replace_all_pages": [
+  [
+   "Passou 20 anos em vendas B2B em grandes empresas (TIM Brasil, SC Johnson, Serasa Experian) atendendo grandes empresários e executivos.",
+   "Passou 20 anos em grandes empresas (TIM Brasil, SC Johnson, Serasa Experian) atendendo grandes empresários e executivos."
+  ],
+  [
+   "Passei 20 anos em vendas B2B em grandes empresas atendendo grandes empresários e executivos de diversos segmentos.",
+   "Passei 20 anos em grandes empresas atendendo grandes empresários e executivos de diversos segmentos."
+  ],
+  [
+   "Thiago Sales passou 20 anos em vendas B2B em grandes empresas (TIM Brasil, SC Johnson, Serasa Experian).",
+   "Thiago Sales passou 20 anos em grandes empresas (TIM Brasil, SC Johnson, Serasa Experian) atendendo grandes empresários."
+  ],
+  [
+   "<span>em vendas B2B no corporativo</span>",
+   "<span>atendendo grandes empresários no corporativo</span>"
+  ],
+  [
+   "20 anos em vendas B2B em grandes empresas antes do mercado financeiro.",
+   "20 anos atendendo grandes empresários antes do mercado financeiro."
+  ],
+  [
+   "Consórcio como investimento: as 3 fases de alavancagem que quase ninguém explica",
+   "Consórcio como investimento: o Método 360 e as 4 fases que quase ninguém explica"
+  ]
+ ],
+ "article_360": {
+  "path": "blog/consorcio-como-investimento-as-3-fases-de-alavancagem.html",
+  "replace_between": [
+   "<header class=\"ahero\">",
+   "<div class=\"box\">"
+  ],
+  "new": "<header class=\"ahero\"><div class=\"wrap\">\n<div class=\"eyebrow\">Estratégia</div>\n<h1>Consórcio como investimento: o Método 360 e as 4 fases que quase ninguém explica</h1>\n<div class=\"meta\">Por <a href=\"../quem-somos/thiago-sales/\">Thiago Sales</a> · 28 out 2026 · atualizado em 1 dez 2026 · 6 min de leitura</div>\n</div></header>\n<div class=\"wrap\"><div class=\"cover\"><img src=\"../assets/a-alavancagem.jpg\" alt=\"Consórcio como investimento: o Método 360 e as 4 fases\"></div></div>\n<article>\n\n<p class=\"lede\">A maioria das pessoas enxerga consórcio como \"compra parcelada sem juros\". Funciona, mas é a forma mais fraca de usar a ferramenta. Quem usa consórcio com estratégia está usando o capital do grupo para construir patrimônio, enquanto o próprio dinheiro continua rendendo.</p>\n<h2>A lógica</h2>\n<p>Você paga uma parcela que é uma fração do crédito. Quando é contemplado, recebe o crédito cheio. O momento da contemplação define qual caminho faz mais sentido. É isso que o <strong>Método 360</strong> organiza: um plano para cada momento, e uma proteção para o plano inteiro.</p>\n<h2>Fase 1: lucro (contemplação do 1º ao 5º ano)</h2>\n<p>Contemplou cedo? Você pagou pouco e tem um crédito cheio na mão. Essa carta tem valor de mercado: tem gente disposta a pagar uma entrada para assumir uma cota já contemplada.</p>\n<p>Você pode vender a carta com <strong>ágio</strong> e realizar o lucro sobre o que pagou. O ágio depende do mercado e do grupo.</p>\n<h2>Fase 2: patrimonial (contemplação do 6º ao 11º ano)</h2>\n<p>Aqui a estratégia muda. Você usa o crédito para comprar um imóvel e coloca para alugar.</p>\n<p>O aluguel passa a ajudar a pagar a parcela do consórcio. Na prática, <strong>o imóvel ajuda a pagar a si mesmo</strong> e, no fim, você tem um bem quitado com boa parte paga pelo inquilino.</p>\n<h2>Fase 3: rentabilidade (contemplação no final do grupo)</h2>\n<p>Quem é contemplado no fim do grupo também tem plano. O dinheiro que ficou guardado ao longo do caminho, aplicado, somado ao crédito corrigido, pode gerar retorno, conforme a aplicação e a correção do grupo.</p>\n<h2>Fase 4: proteção</h2>\n<p>De nada adianta montar o plano perfeito se ele depende de você estar aqui para pagar. Por isso o 360 tem a quarta fase: <strong>proteção</strong>.</p>\n<p>Seguro de vida e coberturas em vida protegem o plano em andamento, a sua renda e a sua família. Se a renda para por doença, acidente ou algo pior, o plano não para junto.</p>\n<div class=\"callout\"><b>O ponto central:</b> no Método 360, cada momento de contemplação tem um plano, e o plano não para quando a sua renda para.</div>\n<h2>O que define o sucesso</h2>\n<ul>\n<li>Escolher o grupo certo, com histórico de contemplações.</li>\n<li>Ter estratégia de lance para antecipar quando fizer sentido.</li>\n<li>Saber o que fazer no dia da contemplação, antes dela acontecer.</li>\n<li>Proteger a renda que paga as parcelas.</li>\n</ul>\n<p>É esse planejamento que separa quem \"fez um consórcio\" de quem construiu patrimônio com ele.</p>\n<p class=\"fontes\" style=\"font-size:14px;color:var(--mut)\">Contemplação por sorteio ou lance não é garantida. Ágio, correção e rendimento variam conforme o grupo, o mercado e a aplicação.</p>\n\n",
+  "desc_old": "Consórcio não é só comprar parcelado. Veja como a carta pode gerar lucro com ágio, virar imóvel que paga a própria parcela ou gerar retorno mesmo no fim do grupo.",
+  "desc_new": "Consórcio não é só comprar parcelado. Conheça o Método 360: lucro com ágio, imóvel que ajuda a pagar a parcela, rentabilidade no fim do grupo e a proteção que segura o plano."
+ }
+}
